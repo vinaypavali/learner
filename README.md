@@ -6,7 +6,7 @@ building things that are useful to me. Finish what I start.
 ## Skills
 | # | Skill | Started | Status | Theory h | Practice h |
 |---|-------|---------|--------|---------:|-----------:|
-| 01 | [Git and GitHub](01-git-and-github/PLAN.md) | 2026-12-07 | active | 0 | 0.25 |
+| 01 | [Git and GitHub](01-git-and-github/PLAN.md) | 2026-12-07 | active | 0.4 | 0.35 |
 
 ## How to start a new skill
 ```powershell
