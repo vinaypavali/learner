@@ -1,0 +1,4 @@
+# Store text files with LF line endings; stops the "LF will be replaced by CRLF" warnings
+* text=auto eol=lf
+# PowerShell scripts keep Windows line endings
+*.ps1 text eol=crlf
