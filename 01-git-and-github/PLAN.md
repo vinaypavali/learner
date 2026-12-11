@@ -26,23 +26,23 @@ PR → merge → pull back to main → delete branch. Plus: resolve a merge conf
 Skipped on purpose (not in the 20%): interactive rebase, cherry-pick, submodules, hooks, git internals,
 GitHub Actions, git-flow branching models, SSH/GPG signing. Learn them only if a real project demands it.
 
-## Theory schedule
+## Theory schedule (Phase 1: finish all of these before any practice)
 | Session | Topic | Resource | Hrs | Done |
 |---------|-------|----------|----:|:----:|
 | 1 | What is version control, the 3 areas, first commits | [Pro Git ch.1–2](https://git-scm.com/book/en/v2) (skim) | 1.5 | ✅ 2026-12-09 |
-| 2 | Branching & merging visually | [learngitbranching.js.org](https://learngitbranching.js.org) — "Introduction Sequence" | 1.5 | |
+| 2 | Branching & merging visually | [learngitbranching.js.org](https://learngitbranching.js.org) — "Introduction Sequence" | 1.5 | ✅ 2026-12-11 |
 | 3 | Remotes, push/pull, GitHub flow | [GitHub flow docs](https://docs.github.com/en/get-started/using-github/github-flow) + `gh help pr` | 1 | |
 | 4 | Undoing things | [Pro Git 2.4 Undoing Things](https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things) | 1 | |
 | 5 | Write my own cheat sheet in `theory/cheatsheet.md` | My own words | 1 | |
 
-## Practice projects (personally useful, smallest first)
+## Practice projects (Phase 2: starts only after all theory is done)
 | # | Project | What it solves for me | Status |
 |---|---------|-----------------------|--------|
 | 0 | Update Git (`winget upgrade Git.Git`), check `git config --global --list` | Modern git, correct identity | done ✅ |
 | 1 | **This learner repo**: commit + push every study session from the terminal | Daily reps of the core loop | todo |
 | 2 | **pc-setup repo** from scratch: notes on my PC setup, git config, PowerShell profile → GitHub | My "a year later" recovery kit | todo |
 | 3 | **Branch + PR habit**: every new skill/project in this repo goes on a branch → PR → merge via `gh` | Real GitHub flow practice | todo |
-| 4 | **Break-it lab** (`practice/break-it-lab/`): cause conflicts, bad commits, lost changes, then recover | Confidence with undo | todo |
+| 4 | **Break-it lab** (`D:\pavali\practice\break-it-lab`): cause conflicts, bad commits, lost changes, then recover | Confidence with undo | todo |
 | 5 | **Fresh-PC drill**: clone my repos into a new folder as if on a new machine, continue work | Proves I can come back anytime | todo |
 | 6 | **Cold-start test** (timed, no notes) | Final exam | todo |
 
