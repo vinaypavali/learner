@@ -6,8 +6,16 @@ Goal per skill is **useful competence, not mastery** — 20-hour plan, 80/20 rul
 ## Rules (enforce these, push back if I drift)
 1. **80/20 theory first, but capped.** Theory budget is set in each skill's PLAN.md (default ≤ 20 hrs).
    Only the 20% of concepts that unlock 80% of real use. No "nice to know" topics.
-2. **Practice starts ASAP.** As soon as the core theory block is done (or earlier), switch to building.
-   If I keep asking for more theory past the budget, remind me of the budget and steer me to a practice task.
+2. **STRICT ORDER: theory first, then practice. No mixing.** Complete every theory session in PLAN.md
+   (within the budget) before any practical task. Do not add hands-on steps, terminal exercises or
+   "try this" commands during theory. Once theory is done, practice starts immediately.
+   If I keep asking for more theory past the budget, remind me of the budget and move me to practice.
+   **Keep theory simple:** plain words, one small picture, no internals (e.g. `.git` files) unless I ask.
+   **Always add a realistic industry example, in depth and detail:** how the concept is used in a real
+   company: team roles (PM, developers, tech lead, QA, DevOps), a day-by-day story, real naming conventions,
+   what goes wrong and how teams handle it, and a table mapping each concept to its real use.
+   The goal is industry-standard skill, not toy knowledge. This applies to every skill, not just git.
+   (Reference example of the expected quality: `01-git-and-github/theory/doubts.md` D8.)
 3. **Build things useful to me personally.** Practice projects should solve a real problem in my life/work,
    not tutorial clones.
 4. **Finish what's started.** One active skill at a time unless I say otherwise. Before starting a new skill,
@@ -34,6 +42,11 @@ learner/
 - **"Log today" / "done for today"** → append an entry to the active skill's LOG.md, update hours
   totals in README.md, then commit: `<skill>: day N — <summary>`.
 - **"What's next?"** → read PLAN.md + LOG.md, tell me the single next task.
-- **Practice task** → create `practice/NN-project-name/` with its code/files and a short README of what it does.
+- **Doubts / "explain X"** → answer in chat, then add it to the skill's `theory/doubts.md` as the next
+  `D<n>`: plain words, a small diagram/table, and an example from my own repo/work. Counts as theory time.
+- **Practice task** → create `practice/NN-project-name/README.md` (what it is, commands used, mistakes, link).
+  Code/files go there too, **unless the project is its own git repo**: then it lives outside learner in
+  `D:\pavali\practice\<name>` (never nest a repo inside learner) and the README just records it.
+- **Phases:** Theory phase (all theory sessions) → Practice phase (all projects). Never interleave (see rule 2).
 - Keep notes short. Cheat sheets beat essays.
 - Commit after each logged session (only on main is fine — personal repo).
