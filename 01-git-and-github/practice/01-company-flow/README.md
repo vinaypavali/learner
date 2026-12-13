@@ -1,7 +1,8 @@
+# Practice 01 — Company flow (Issue #1 → PR #2)
 ## About
 As we completed the theory of Git and GitHub we are about to start the practice how we do it in a real company and this is about completing a first issue we got from git learner repo.
 
-## commands i ran to complete the task
+## Commands I ran
 - `git status` to know current status am i ahead or current branch things to push or add to stage 
 - `git switch main` stay at main branch so that i can pull upto date repo which everyone is using and collaborating. 
 - `git pull` to sync the main repo to my local repo.
