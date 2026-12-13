@@ -51,4 +51,7 @@ learner/
   `D:\pavali\practice\<name>` (never nest a repo inside learner) and the README just records it.
 - **Phases:** Theory phase (all theory sessions) → Practice phase (all projects). Never interleave (see rule 2).
 - Keep notes short. Cheat sheets beat essays.
-- Commit after each logged session (only on main is fine — personal repo).
+- **Every change goes through a branch + PR, never straight to `main`** (rule 5), logs included:
+  branch `chore/...` / `docs/...` / `feature/...` → commit → push → PR → review → squash-merge.
+  Tickets are GitHub Issues; Claude plays PM (writes issues) and tech lead (reviews the user's PRs);
+  for Claude's own PRs the user is the reviewer and merges them.

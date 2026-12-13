@@ -1,6 +1,13 @@
 # Git and GitHub — Daily log
 
-Totals → Theory: 4.9 h · Practice: 0.35 h
+Totals → Theory: 4.9 h · Practice: 1.85 h
+
+## 2026-12-13 · Day 3, session 2 · 1.5 h (practice), first company-style ticket
+- Did: Issue #1 (written by the "PM") → branch `docs/1-practice-record` → 3 commits → PR #2 →
+  2 rounds of tech-lead review (formatting, accuracy, acceptance criteria) → approved → squash-merged →
+  issue auto-closed by `Closes #1` → local cleanup.
+- Stuck on: why `-u origin` on first push; why the PR updates itself; stale `origin/docs/...` after merge (D10).
+- Next: `git fetch --prune`; review Claude's PR for this log (role swap: I'm the reviewer); then ticket #2.
 
 ## 2026-12-13 · Day 3 · 3 h (theory), THEORY PHASE COMPLETE
 - Did: session 3 (remotes, push/pull, PRs, code review, squash merge, branch protection),
