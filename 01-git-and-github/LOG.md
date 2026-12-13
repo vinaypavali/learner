@@ -1,6 +1,12 @@
 # Git and GitHub — Daily log
 
-Totals → Theory: 4.9 h · Practice: 1.85 h
+Totals → Theory: 4.9 h · Practice: 3.35 h
+
+## 2026-12-13 · Day 3, session 3 · 1.5 h (practice), first merge conflict ✅ Task 1 of 5
+- Did: Issue #4 → branch `docs/4-practice-record-title` → PR #5. Teammate PR #6 (same lines) merged first →
+  conflict → `fetch` + `merge origin/main` → resolved in VS Code → pushed → approved → squash-merged → issue auto-closed.
+- Stuck on: `-- delete-branch` typo made the merge fail silently and I kept going; local main was behind after merging #6 (D11).
+- Next: Task 2, pc-setup repo from an empty folder (new project: `init` → `gh repo create`).
 
 ## 2026-12-13 · Day 3, session 2 · 1.5 h (practice), first company-style ticket
 - Did: Issue #1 (written by the "PM") → branch `docs/1-practice-record` → 3 commits → PR #2 →
