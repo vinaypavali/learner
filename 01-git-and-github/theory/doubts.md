@@ -215,3 +215,18 @@ Mon  main ──●─────────────────●──�
 | Merge `main` into my branch | Staying up to date with teammates' work |
 | Conflict | Two people changed the same line, so they talk and decide |
 | Remote (GitHub) | Where the team meets: branches, PRs, reviews (session 3) |
+
+---
+
+## D9 · Self-test corrections (2026-12-13), the things I got wrong or half-right
+
+| Topic | My mistake | Correct |
+|-------|-----------|---------|
+| Branch names | `feature/APP-310_Add_dark_mode` | lowercase + hyphens: `feature/APP-310-add-dark-mode` |
+| Updating a PR | commit only | **commit + `git push`**. The PR only sees what's on GitHub |
+| Push rejected | pull | `git pull` **then `git push` again** |
+| Undo a pushed commit | `git commit revert` | **`git revert <commit-id>`** then push. New commit that undoes, history not rewritten |
+| Bad PR broke production | didn't know | **Revert first, investigate later.** GitHub "Revert" button → revert PR → merge → deploy. Never delete commits from `main`: needs force-push, breaks everyone's copies, hides what happened |
+| New PC, a year later | `init` + new repo | Repo already exists → **`clone`**. Install git + gh → `git config` name/email → `gh auth login` → `git clone <url>` → `git status` → branch and continue. `init` is only for brand-new projects |
+
+**Lesson:** always ask "which situation am I in?" first. New or existing project? Pushed or not pushed?

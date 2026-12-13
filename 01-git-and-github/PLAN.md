@@ -31,9 +31,9 @@ GitHub Actions, git-flow branching models, SSH/GPG signing. Learn them only if a
 |---------|-------|----------|----:|:----:|
 | 1 | What is version control, the 3 areas, first commits | [Pro Git ch.1–2](https://git-scm.com/book/en/v2) (skim) | 1.5 | ✅ 2026-12-09 |
 | 2 | Branching & merging visually | [learngitbranching.js.org](https://learngitbranching.js.org) — "Introduction Sequence" | 1.5 | ✅ 2026-12-11 |
-| 3 | Remotes, push/pull, GitHub flow | [GitHub flow docs](https://docs.github.com/en/get-started/using-github/github-flow) + `gh help pr` | 1 | |
-| 4 | Undoing things | [Pro Git 2.4 Undoing Things](https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things) | 1 | |
-| 5 | Write my own cheat sheet in `theory/cheatsheet.md` | My own words | 1 | |
+| 3 | Remotes, push/pull, GitHub flow | [GitHub flow docs](https://docs.github.com/en/get-started/using-github/github-flow) + `gh help pr` | 1 | ✅ 2026-12-12 |
+| 4 | Undoing things | [Pro Git 2.4 Undoing Things](https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things) | 1 | ✅ 2026-12-12 |
+| 5 | Write my own cheat sheet in `theory/cheatsheet.md` | My own words | 1 | ✅ 2026-12-13 |
 
 ## Practice projects (Phase 2: starts only after all theory is done)
 | # | Project | What it solves for me | Status |
@@ -47,6 +47,6 @@ GitHub Actions, git-flow branching models, SSH/GPG signing. Learn them only if a
 | 6 | **Cold-start test** (timed, no notes) | Final exam | todo |
 
 ## Done when
-- [ ] Theory budget used (6 h)
+- [x] Theory phase complete (4.9 of 6 h, 2026-12-13)
 - [ ] Projects 0–5 done
 - [ ] Cold-start test passed in ≤ 15 min

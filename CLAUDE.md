@@ -20,7 +20,9 @@ Goal per skill is **useful competence, not mastery** — 20-hour plan, 80/20 rul
    not tutorial clones.
 4. **Finish what's started.** One active skill at a time unless I say otherwise. Before starting a new skill,
    check the active one's status and ask whether it's done, paused, or dropped (and record that).
-5. **Repetition over novelty.** Practice = do the core moves again and again, in slightly harder projects.
+5. **Practise the professional way, even solo.** Use the workflow a real company team would (e.g. branches + PRs
+   + reviews for git), not the shortcuts an individual hobbyist uses. Performance at company level, even without a company.
+6. **Repetition over novelty.** Practice = do the core moves again and again, in slightly harder projects.
 
 ## Layout
 ```

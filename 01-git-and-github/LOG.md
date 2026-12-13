@@ -1,6 +1,13 @@
 # Git and GitHub — Daily log
 
-Totals → Theory: 1.9 h · Practice: 0.35 h
+Totals → Theory: 4.9 h · Practice: 0.35 h
+
+## 2026-12-13 · Day 3 · 3 h (theory), THEORY PHASE COMPLETE
+- Did: session 3 (remotes, push/pull, PRs, code review, squash merge, branch protection),
+  session 4 (undo ladder: restore, amend, reset --soft, revert, stash, reflog; incident + blameless post-mortem),
+  session 5 (cheat sheet in `theory/cheatsheet.md` + 7-question self-test: 3 right, 2 partial, 2 wrong).
+- Stuck on: "pushed vs not pushed" undo choice, and clone (existing repo) vs init (new). Corrections in D9.
+- Next: practice phase, project 1 (learner repo the company way: branch → PR → merge).
 
 ## 2026-12-11 · Day 2 · 1.5 h (theory)
 - Did: theory session 2 complete. learngitbranching Introduction Sequence (commits, branches, merge).
