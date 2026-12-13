@@ -1,3 +1,4 @@
+# 01 · Company flow: first ticket
 ## About
 As we completed the theory of Git and GitHub we are about to start the practice how we do it in a real company and this is about completing a first issue we got from git learner repo.
 
@@ -15,3 +16,10 @@ As we completed the theory of Git and GitHub we are about to start the practice 
 ## confused me
 - why use -u and origin why not directly git push because im already in the branch.
 - how come pr updated automatiocally why not create a pr.
+
+## After approval
+
+- `gh pr merge 3 --squash --delete-branch` merges Pull Request #3 using squash merging and deletes the source branch afterward.
+- `git pull` its a fetch + merge, downloads the latest changes from the remote repository and integrates them into your current local branch.
+- `git fetch --prune` downloads the latest updates from the remote repository and removes stale remote-tracking branches that no longer exist on the remote.
+- `git log --oneline -3` displays the 3 most recent commits in a short, one-line format.
