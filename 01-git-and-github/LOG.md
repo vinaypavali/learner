@@ -1,6 +1,12 @@
 # Git and GitHub — Daily log
 
-Totals → Theory: 4.9 h · Practice: 3.35 h
+Totals → Theory: 4.9 h · Practice: 3.85 h
+
+## 2026-12-13 · Day 3, session 4 · 0.5 h (practice), new project from empty folder ✅ Task 2 of 5
+- Did: `D:\pavali\practice\pc-setup`: `git init` → README + .gitignore → `chore: initial commit` →
+  `gh repo create pc-setup --private --source . --push` → verified. Record in `practice/02-pc-setup/`.
+- Stuck on: nothing. Skipped the export tickets (my choice).
+- Next: Task 3, break-it lab (undo ladder).
 
 ## 2026-12-13 · Day 3, session 3 · 1.5 h (practice), first merge conflict ✅ Task 1 of 5
 - Did: Issue #4 → branch `docs/4-practice-record-title` → PR #5. Teammate PR #6 (same lines) merged first →
