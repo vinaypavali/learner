@@ -3,11 +3,11 @@
 
 ## commands i ran to complete the task
 - `git status` to know current status am i ahead or current branch things to push or add to stage 
-- `git swtich main` stay at main branch so that i can pull upto date repo which everyone is using and collaborating. 
+- `git switch main` stay at main branch so that i can pull upto date repo which everyone is using and collaborating. 
 - `git pull` to sync the main repo to my local repo.
 - `git switch -c docs/1-practice-record` the branch im going to complete my first task.
 - Created a folder 01-company-flow and file a file README.md to work on as per task mentioned in the issue 
-- `git add 01-git-and-github/practice/01-company-flow/README` added the modified and created and untracked files to the stage.
+- `git add 01-git-and-github/practice/01-company-flow/README.md` added the modified and created and untracked files to the stage.
 - `git commit -m "docs: add practice record for project 1 (#1)"
 ` commited the staged folders and files to my local repo.
 - `git push -u origin docs/1-practice-record
@@ -15,4 +15,6 @@
 - `gh pr create --title "Add practice record for project 1" --body "Closes #1"
 `
 
-
+## confused me
+- why use -u and origin why not directly git push because im already in the branch.
+- how come pr updated automatiocally why not create a pr.
