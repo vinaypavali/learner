@@ -41,7 +41,7 @@ GitHub Actions, git-flow branching models, SSH/GPG signing. Learn them only if a
 | 0 | Update Git (`winget upgrade Git.Git`), check `git config --global --list` | Modern git, correct identity | done ✅ |
 | 1 | **This learner repo**: commit + push every study session from the terminal | Daily reps of the core loop | todo |
 | 2 | **pc-setup repo** from scratch: notes on my PC setup, git config, PowerShell profile → GitHub | My "a year later" recovery kit | todo |
-| 3 | **Branch + PR habit**: every new skill/project in this repo goes on a branch → PR → merge via `gh` | Real GitHub flow practice | todo |
+| 3 | **Branch + PR habit**: every new skill/project in this repo goes on a branch → PR → merge via `gh` | Real GitHub flow practice | in progress: PR #2 merged |
 | 4 | **Break-it lab** (`D:\pavali\practice\break-it-lab`): cause conflicts, bad commits, lost changes, then recover | Confidence with undo | todo |
 | 5 | **Fresh-PC drill**: clone my repos into a new folder as if on a new machine, continue work | Proves I can come back anytime | todo |
 | 6 | **Cold-start test** (timed, no notes) | Final exam | todo |

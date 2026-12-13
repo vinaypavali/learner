@@ -230,3 +230,19 @@ Mon  main ──●─────────────────●──�
 | New PC, a year later | `init` + new repo | Repo already exists → **`clone`**. Install git + gh → `git config` name/email → `gh auth login` → `git clone <url>` → `git status` → branch and continue. `init` is only for brand-new projects |
 
 **Lesson:** always ask "which situation am I in?" first. New or existing project? Pushed or not pushed?
+
+---
+
+## D10 · Why `push -u origin <branch>` the first time? Why does a PR update itself?
+
+**`-u` and `origin`:** a new branch exists **only on my PC**. A plain `git push` doesn't know where to send it
+("no upstream branch"). `git push -u origin docs/1-practice-record` says: send to GitHub (`origin`), create a branch
+with this name there, and **remember the link** (`-u`). After that, plain `git push` / `git pull` work.
+→ `-u` once per new branch.
+
+**PR updates automatically:** a PR is not a frozen copy, it's a **live window onto a branch**
+("everything on this branch that isn't in `main`"). Push more commits to the branch and the PR shows them.
+→ Fix review feedback on the **same branch**, never open a new PR. The whole conversation stays in one place.
+
+**Bonus (from merging PR #2):** after a branch is deleted on GitHub, `git branch -a` still shows
+`remotes/origin/<branch>`, because that's my PC's *memory* of GitHub (D3). `git fetch --prune` makes it forget deleted branches.
