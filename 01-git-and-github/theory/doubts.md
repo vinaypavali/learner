@@ -246,3 +246,17 @@ with this name there, and **remember the link** (`-u`). After that, plain `git p
 
 **Bonus (from merging PR #2):** after a branch is deleted on GitHub, `git branch -a` still shows
 `remotes/origin/<branch>`, because that's my PC's *memory* of GitHub (D3). `git fetch --prune` makes it forget deleted branches.
+
+---
+
+## D11 · Lessons from my first merge conflict (Issue #4 → PR #5)
+
+| What happened | Lesson |
+|---------------|--------|
+| A teammate's PR #6 changed the same first line as my PR #5 → GitHub: "This branch has conflicts" | Conflicts happen when **two people change the same lines**. Normal team life, not an error |
+| `git fetch` → `git merge origin/main` → `CONFLICT` → fixed markers in VS Code → `git add` → `git commit --no-edit` → `git push` | Resolve on **my branch** by bringing `main` in. The PR updates itself |
+| The teammate's `## Commands I ran` change merged **automatically** | Git only stops for the same lines. Everything else merges by itself |
+| `gh pr merge 5 --squash -- delete-branch` → `accepts at most 1 arg(s), received 2` → I kept going | **Read every output. An error means stop.** `-- x` ≠ `--x` |
+| After squash, my merge commit `7c2cf8b` isn't on `main`, just one new commit `f01c029` | Squash = whole branch → **1 new commit** on main. Clean history |
+| `Updating 6395199..f01c029  Fast-forward` | My local main had nothing new, so the label just slid forward (D7) |
+| main now says `added title… (#4) (#5)` forever | Commit messages are permanent team history → `type: imperative message (#ticket)` |
