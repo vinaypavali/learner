@@ -12,7 +12,7 @@ reading forever and never finishing.
 ## Skills
 | # | Skill | Started | Status | Phase | Theory h | Practice h |
 |---|-------|---------|--------|-------|---------:|-----------:|
-| 01 | [Git and GitHub](01-git-and-github/PLAN.md) | 2026-12-07 | active | practice: task 1 of 5 done | 4.9 | 3.35 |
+| 01 | [Git and GitHub](01-git-and-github/PLAN.md) | 2026-12-07 | active | practice: task 2 of 5 done | 4.9 | 3.85 |
 
 ## Repo layout
 ```

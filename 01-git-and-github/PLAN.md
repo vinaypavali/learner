@@ -40,7 +40,7 @@ GitHub Actions, git-flow branching models, SSH/GPG signing. Learn them only if a
 |---|---------|-----------------------|--------|
 | 0 | Update Git (`winget upgrade Git.Git`), check `git config --global --list` | Modern git, correct identity | done ✅ |
 | 1 | **This learner repo**: commit + push every study session from the terminal | Daily reps of the core loop | todo |
-| 2 | **pc-setup repo** from scratch: notes on my PC setup, git config, PowerShell profile → GitHub | My "a year later" recovery kit | todo |
+| 2 | **pc-setup repo** from scratch: notes on my PC setup, git config, PowerShell profile → GitHub | My "a year later" recovery kit | done ✅ (bootstrap only) |
 | 3 | **Branch + PR habit**: every new skill/project in this repo goes on a branch → PR → merge via `gh` | Real GitHub flow practice | in progress: PRs #2, #5 (conflict) merged |
 | 4 | **Break-it lab** (`D:\pavali\practice\break-it-lab`): cause conflicts, bad commits, lost changes, then recover | Confidence with undo | todo |
 | 5 | **Fresh-PC drill**: clone my repos into a new folder as if on a new machine, continue work | Proves I can come back anytime | todo |
@@ -50,7 +50,7 @@ GitHub Actions, git-flow branching models, SSH/GPG signing. Learn them only if a
 | Task | Status |
 |------|--------|
 | 1. Merge conflict (Issue #4) | ✅ 2026-12-13 |
-| 2. pc-setup repo: new project from empty folder | todo |
+| 2. pc-setup repo: new project from empty folder | ✅ 2026-12-13 |
 | 3. Break-it lab: undo ladder | todo |
 | 4. Fresh-PC drill: clone and continue | todo |
 | 5. Cold-start test (≤ 15 min, no notes) | todo |

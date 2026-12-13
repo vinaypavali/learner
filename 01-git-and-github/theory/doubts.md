@@ -249,7 +249,7 @@ with this name there, and **remember the link** (`-u`). After that, plain `git p
 
 ---
 
-## D11 · Lessons from my first merge conflict (Issue #4 → PR #5)
+## D11 · Lessons from my first merge conflict: Issue #4 → PR #5
 
 | What happened | Lesson |
 |---------------|--------|
