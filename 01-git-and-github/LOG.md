@@ -2,6 +2,10 @@
 
 Totals → Theory: 4.9 h · Practice: 3.85 h
 
+## 2026-12-14 · PAUSED
+- Paused by choice to start skill 02 (MQL5 EA development). Resume at task 3 (break-it lab), round 1:
+  pc-setup Issue #1, branch `docs/1-readme-gitignore` exists, nothing committed. Left: tasks 3, 4, 5.
+
 ## 2026-12-13 · Day 3, session 4 · 0.5 h (practice), new project from empty folder ✅ Task 2 of 5
 - Did: `D:\pavali\practice\pc-setup`: `git init` → README + .gitignore → `chore: initial commit` →
   `gh repo create pc-setup --private --source . --push` → verified. Record in `practice/02-pc-setup/`.

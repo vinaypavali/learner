@@ -1,6 +1,6 @@
 # Git and GitHub — Plan
 
-Started: 2026-12-07 · Status: active · Theory budget: 6 hrs (+14 hrs practice = 20)
+Started: 2026-12-07 · Status: **paused 2026-12-14** (resume at task 3 round 1: pc-setup branch `docs/1-readme-gitignore`, nothing committed yet) · Theory budget: 6 hrs (+14 hrs practice = 20)
 
 ## Why I'm learning this
 - So that any day, even a year from now, I can sit at my PC and take a project from an empty folder
