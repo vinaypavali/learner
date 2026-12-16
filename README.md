@@ -7,12 +7,15 @@ reading forever and never finishing.
 1. **Plan:** break the skill down and pick the 20% that gives 80% of real-world use.
 2. **Theory phase:** short, capped theory sessions, each with a realistic company example. Doubts get written down and answered.
 3. **Practice phase:** build things that are useful to me, repeating the core moves until they're automatic.
-4. **Finish:** pass a "done when" test, then move to the next skill. One skill at a time.
+4. **Finish:** pass a "done when" test, then move to the next skill. One skill at a time (a skill can be paused, with the resume point recorded).
+
+**Learning only:** `learner` is for learning. Production work (e.g. live trading strategies and EAs) lives in a separate project repo.
 
 ## Skills
 | # | Skill | Started | Status | Phase | Theory h | Practice h |
 |---|-------|---------|--------|-------|---------:|-----------:|
-| 01 | [Git and GitHub](01-git-and-github/PLAN.md) | 2026-12-07 | active | practice: task 2 of 5 done | 4.9 | 3.85 |
+| 01 | [Git and GitHub](01-git-and-github/PLAN.md) | 2026-12-07 | ⏸ paused | practice: task 2 of 5 done | 4.9 | 3.85 |
+| 02 | [Algo Trading](02-algo-trading/PLAN.md) | 2026-12-14 | active | theory (0 of 6 sessions) | 0 | 0 |
 
 ## Repo layout
 ```
@@ -21,7 +24,7 @@ learner/
 ├── CLAUDE.md              ← rules of the system (also used by Claude Code)
 ├── new-skill.ps1          ← creates a new skill folder from the template
 ├── _template/             ← PLAN.md + LOG.md copied for every new skill
-└── 01-git-and-github/
+├── 01-git-and-github/      ← one folder per skill (02-algo-trading/, …)
     ├── PLAN.md            ← goal, 80/20 breakdown, theory schedule, practice projects
     ├── LOG.md             ← daily progress log
     ├── theory/            ← notes and doubts.md (questions answered)
