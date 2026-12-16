@@ -1,4 +1,4 @@
-# Learn Trading — Daily log
+# Algo Trading — Daily log
 
 Totals → Theory: 0 h · Practice: 0 h
 
