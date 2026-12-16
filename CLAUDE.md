@@ -49,6 +49,10 @@ learner/
 - **Practice task** → create `practice/NN-project-name/README.md` (what it is, commands used, mistakes, link).
   Code/files go there too, **unless the project is its own git repo**: then it lives outside learner in
   `D:\pavali\practice\<name>` (never nest a repo inside learner) and the README just records it.
+- **Learning only:** `learner` (and its practice repos in `D:\pavali\practice\`) is for learning the skill. Production
+  work (live strategies, production EAs) goes in a separate project repo outside `learner`, never mixed in.
+- **Planned skills:** a skill can be created as "planned" (folder + PLAN.md) while another is active; it becomes active
+  only when the current one is done or paused.
 - **Phases:** Theory phase (all theory sessions) → Practice phase (all projects). Never interleave (see rule 2).
 - Keep notes short. Cheat sheets beat essays.
 - **Every change goes through a branch + PR, never straight to `main`** (rule 5), logs included:

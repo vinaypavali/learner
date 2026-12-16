@@ -1,7 +1,7 @@
 # MQL5 EA development — Plan
 
 Started: 2026-12-14 · Status: active · Theory budget: 7 hrs (+13 hrs practice = 20)
-Track: **Algo trading career**: 02 MQL5 EA development → 03 Strategy research & robust backtesting → 04 Production ops (multi-EA, VPS, monitoring)
+Track: **Algo trading career**: **02 MQL5 EA development** → 03 Learn Trading (edge research, 5 stages) → 04 Production ops (multi-EA, VPS, monitoring)
 
 ## Why I'm learning this
 - To build my **own** Expert Advisors in MQL5 for prop-firm accounts (FundingPips 1-Step first, other types later),
@@ -58,7 +58,7 @@ All code lives in a **private repo `mt5-eas`**, worked the company way: issues �
 | 1 | **Hello EA**: events, new-bar detection, prints account & symbol info | First compile → run → log loop | todo |
 | 2 | **`PropGuard.mqh`**: % risk lot sizing, daily-loss + max-DD guard (close all + stop), news window, spread filter | Reusable risk module for every future EA | todo |
 | 3 | **Strategy EA v1**: a simple, well-known strategy (e.g. session range breakout) using PropGuard; backtest 2+ yrs real ticks | First complete EA | todo |
-| 4 | **Hardening**: restart-safe state, retcode handling, input validation, structured logs | Survives real-world failures | todo |
+| 4 | **Hardening**: restart-safe state, retcode handling, input validation, structured logs, write every trade to SQLite (`Database*` functions) | Survives real-world failures; prepares skill 03's trades DB | todo |
 | 5 | **Deploy**: VPS + demo account, run ≥ 1 week forward, read logs, tag release `v1.0.0` | Running 24/5 like a desk | todo |
 | 6 | **Final test** (≤ 2 h from blank file) | Proves the skill | todo |
 
